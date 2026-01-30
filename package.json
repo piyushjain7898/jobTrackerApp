@@ -11,6 +11,8 @@
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "^2.2.0",
+    "@react-native-community/datetimepicker": "^8.6.0",
+    "@react-native-picker/picker": "^2.4.10",
     "@react-native/new-app-screen": "0.83.1",
     "@react-navigation/elements": "^2.9.3",
     "@react-navigation/native-stack": "^7.9.0",
